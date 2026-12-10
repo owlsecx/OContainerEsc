@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OContainerEsc
+Comment=Offline container-escape auditor — scans inspect configs AND compose/k8s/Dockerfile manifests, maps to ATT&CK, never escapes
+Exec=OContainerEsc
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=Security;System;
+Keywords=OContainerEsc;owlsec;security;container;docker;kubernetes;escape;privileged;manifest;cwe-269;
+StartupNotify=true
