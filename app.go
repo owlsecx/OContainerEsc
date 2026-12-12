@@ -18,7 +18,7 @@ import (
 
 const (
 	appName    = "OContainerEsc"
-	appVersion = "1.0.1"
+	appVersion = "1.0"
 	appAuthor  = "khaled.s.haddad"
 	appWebsite = "owlsec.org"
 	appTagline = "Container Escape Auditor"
